@@ -157,4 +157,4 @@ Construiría un sistema de contenido reutilizable en vez de manuales independien
 
 ## Conversemos
 
-[daniela.rztz26@gmail.com](mailto:daniela.rztz26@gmail.com) · 55 4512 1599 · [LinkedIn](https://www.linkedin.com/in/daniela-r-toriz-024aa869/?locale=es)
+[daniela.rztz26@gmail.com](mailto:daniela.rztz26@gmail.com) · [+52 55 4344 0426](tel:+525543440426) · [WhatsApp](https://wa.me/525543440426) · [LinkedIn](https://www.linkedin.com/in/daniela-r-toriz-024aa869/?locale=es)
