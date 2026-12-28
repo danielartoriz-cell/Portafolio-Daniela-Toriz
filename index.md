@@ -5,17 +5,53 @@ title: Daniela Rodríguez Toríz
 
 ## Sobre mí
 
-Quince años en el punto donde el producto se encuentra con quien lo usa. Empecé coordinando service desk y field services en contact center, seguí dando soporte de segundo nivel en telefonía y PBX, pasé a QA en fintech y terminé rediseñando flujos completos de producto. Ese recorrido me dio algo poco común: entiendo cómo se construye un producto, cómo falla técnicamente y cómo lo vive quien lo usa del otro lado.
+Soy **Defect & Incident Manager en AppWhere para BanCoppel**. Tengo 15 años de experiencia en TI y más de ocho en gestión de servicios (ITSM). He trabajado en banca, fintech, telecomunicaciones y centros de contacto.
 
-Mi formación en Psicología Clínica es la herramienta que más uso sin que aparezca en el título del puesto. Saber escuchar lo que alguien realmente necesita —y no lo que dice que necesita— es la mitad del trabajo de investigación con usuarios.
+Empecé coordinando equipos de soporte. Después aprendí a diagnosticar fallas de telefonía, probar aplicaciones y rediseñar procesos de alta de comercios. Hoy uso esa experiencia para conectar el impacto que reporta el negocio con las pruebas que necesita el equipo técnico para dar una falla por resuelta.
 
-Actualmente curso Ingeniería en Desarrollo de Software y trabajo en operaciones de producto y ruteo en telecomunicaciones.
+## Caso 1 — Incidentes y defectos en aplicaciones bancarias
 
-**Dónde he trabajado:** Conekta (fintech de pagos) · Spin · Santander vía Sphera-TI · Visa · Mitrol · TKM Customer Solutions · Gazeti Telecom
+**AppWhere · Cliente BanCoppel · Octubre de 2026 a la fecha**
 
----
+### Cómo decido qué atender primero
 
-## Caso 1 — Rediseño del onboarding de comercios
+En producción, identifico qué operación bancaria está afectada y con qué urgencia debe recuperarse. En preproducción, reviso qué parte del flujo falla y qué criterios de aceptación quedan pendientes. Con esa información priorizo el caso y coordino a QA, Desarrollo, Infraestructura y Negocio.
+
+### Durante la atención
+
+Acuerdo con los equipos las medidas de contención y doy seguimiento al restablecimiento. En los reportes a negocio distingo el impacto confirmado, las acciones en curso y los riesgos que siguen abiertos.
+
+### Qué necesito para cerrar
+
+Doy seguimiento a las pruebas funcionales y de aceptación de usuario (UAT). Documento las evidencias de la corrección, participo en el análisis de causa raíz (RCA) y mantengo el seguimiento de las acciones preventivas.
+
+## Caso 2 — Coordinación de incidentes mayores y cambios
+
+**Sphera-TI · Proyecto Santander · Abril de 2025 a abril de 2026**
+
+### Recuperación del servicio
+
+Durante incidentes mayores, reunía a los equipos técnicos en un puente de atención, acordaba medidas de contención y comunicaba a negocio y dirección cómo evolucionaba el impacto.
+
+### Escalamiento y control de cambios
+
+Revisaba la antigüedad de los tickets pendientes junto con los acuerdos de servicio (SLA) y de operación (OLA). Esto me permitía identificar qué casos requerían escalamiento antes del vencimiento.
+
+En los comités de cambios revisaba la ventana de implementación, los criterios para autorizar o detener el cambio y el plan de reversión. Tras el incidente, documentaba el cierre y el análisis de causa raíz.
+
+## Caso 3 — Escalamiento de fallas de voz y mensajería
+
+**Gazeti Telecomm · Febrero a septiembre de 2026**
+
+### Del diagnóstico al operador
+
+Para investigar degradaciones de voz analizaba los registros de llamadas (CDR) en PostgreSQL. Con los datos de volumen, efectividad y causas de falla, podía explicar a clientes y proveedores qué se estaba investigando.
+
+### Una matriz para cuatro operadores
+
+Consolidé en un solo documento las rutas de escalamiento de Telcel, AT&T, izzi y Altán. Para cada operador definí los responsables, los niveles de atención y los tiempos de respuesta. El equipo podía consultar con quién continuar el caso y cuándo escalarlo.
+
+## Caso 4 — Rediseño del onboarding de comercios
 
 **Conekta · 2022–2024 · De 7 días a 24 horas de validación**
 
@@ -63,7 +99,7 @@ Instrumentaría la tasa de finalización por etapa **antes** de intervenir. Ten�
 
 ---
 
-## Caso 2 — Simplificación del plugin de e-commerce
+## Caso 5 — Simplificación del plugin de e-commerce
 
 **Conekta · 2022–2024 · De ~100 tickets por lanzamiento a prácticamente 1**
 
@@ -107,54 +143,42 @@ Construiría un sistema de contenido reutilizable en vez de manuales independien
 
 ## Cómo trabajo
 
-**Investigación** — Entrevistas y escucha directa de usuarios, análisis de tickets y patrones de soporte, recorrido sistemático de flujos, análisis de comportamiento
+**Seguimiento del servicio.** Diseñé un tablero de 14 indicadores con alertas visuales para revisar el cumplimiento de SLA, los tiempos de resolución, la reincidencia y el volumen de tickets pendientes.
 
-**Diseño** — Mapeo y rediseño de flujos, simplificación de procesos, especificación de requerimientos para desarrollo, Figma
+**Procesos y controles.** Diseñé un modelo de gestión basado en ITIL 4 y Scrum con procedimientos de escalamiento y reversión de cambios.
 
-**Contenido** — Documentación de producto, manuales de integración, UX writing, capacitación y sesiones con clientes
-
-**Validación** — Pruebas de usabilidad, QA funcional y de interfaz, contraste de implementación contra diseño, pruebas de aceptación, Selenium y Cypress
-
-**Datos** — SQL y PostgreSQL, Redash, definición y seguimiento de métricas de uso
-
-**Técnico** — Telefonía y PBX, SIP, SMPP, VoIP, SMS A2P, análisis de CDR
-
-**Colaboración** — Enlace entre producto, desarrollo, QA, soporte y negocio · Agile/Scrum · ITIL
-
----
-
-## Formación
-
-**Ingeniería en Desarrollo de Software** — UVEG (en curso)
-
-**Psicología Clínica** — Universidad Latinoamericana (ULA)
-
-**Formación en QA y UX/UI** — Udemy
-
-**ITIL Foundation** · **Scrum Fundamentals**
-
----
+**Herramientas.** Trabajo con Jira Service Management, ServiceNow, Zendesk, GLPI y Zammad. Para analizar datos uso SQL, PostgreSQL, Redash y Excel. Para pruebas funcionales y de regresión he usado Selenium, Cypress y Postman.
 
 ## Trayectoria
 
-**Ops & Routing Manager** — Gazeti Telecom · Feb 2026 – Actualidad
+**AppWhere · Cliente BanCoppel** — Defect & Incident Manager · Oct 2026 – Actualidad
 
-**Gestor de Cambios, Incidentes y Problemas** — Sphera-TI / Santander · Abr 2025 – Abr 2026
+**Gazeti Telecomm** — Routing & Operations Manager · Feb 2026 – Sep 2026
 
-**QA Engineer** — Spin · Sep 2024 – Feb 2025
+**Sphera-TI · Proyecto Santander** — Gestora de Cambios, Incidentes y Problemas · Abr 2025 – Abr 2026
 
-**QA Jr** — Conekta · Abr 2022 – Sep 2024
+**Spin** — QA Engineer · Sep 2024 – Feb 2025
 
-**Especialista de Soporte Técnico** — Conekta · Feb 2021 – Abr 2022
+**Conekta** — Especialista de Soporte Técnico y QA · Feb 2021 – Sep 2024
 
-**Especialista de Soporte Técnico** — Visa · Oct 2018 – Feb 2020
+**Visa** — Especialista de Soporte Técnico · Oct 2018 – Feb 2020
 
-**Soporte Técnico de Segundo Nivel, Telefonía** — Mitrol · Ene 2017 – Oct 2018 · Capacitación en las sedes de España y Argentina
+**Mitrol** — Soporte Técnico de Segundo Nivel en Telefonía · Ene 2017 – Oct 2018
 
-**Coordinadora de Field Services y Service Desk** — TKM Customer Solutions · Feb 2011 – Ene 2017
+**TKM Customer Solutions** — Coordinadora de Field Services y Service Desk · Feb 2011 – Ene 2017
 
----
+## Formación
+
+**Ingeniería en Desarrollo de Software** — Universidad Virtual del Estado de Guanajuato (en curso).
+
+**Licenciatura en Psicología Clínica** — Universidad Latinoamericana.
+
+**Certificaciones y cursos** — ITIL Foundation, Scrum Fundamentals, Diseño UX (Google) y QA y UX/UI (Udemy).
+
+**Idiomas** — Español nativo e inglés intermedio con énfasis en lectura y escritura técnica.
 
 ## Conversemos
+
+Ciudad de México · Disponibilidad para trabajo remoto y guardias ante incidentes críticos.
 
 [daniela.rztz26@gmail.com](mailto:daniela.rztz26@gmail.com) · [+52 55 4344 0426](tel:+525543440426) · [WhatsApp](https://wa.me/525543440426) · [LinkedIn](https://www.linkedin.com/in/daniela-r-toriz-024aa869/?locale=es)
