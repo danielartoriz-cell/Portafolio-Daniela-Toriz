@@ -2,8 +2,8 @@
 <html lang="es">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ page.title | escape }} · QA y operaciones de producto</title>
-<meta name="description" content="Portafolio de Daniela Rodríguez Toríz. Casos de QA, experiencia de usuario y operaciones en productos digitales.">
+<title>{{ page.title | escape }} · Defect &amp; Incident Manager</title>
+<meta name="description" content="Portafolio de Daniela Rodríguez Toríz. Gestión de incidentes y defectos en banca, telecomunicaciones y fintech.">
 <style>
 :root{color-scheme:dark;--bg:#100d19;--ink:#faf5ff;--muted:#c5bbd5;--pink:#ff87ce;--line:#393147;--card:#1b1628}
 :root.light{color-scheme:light;--bg:#faf7ff;--ink:#20162e;--muted:#554761;--pink:#941257;--line:#d7cde5;--card:white}
@@ -51,15 +51,18 @@ svg{position:relative;display:block;transform:none;right:auto;width:min(92%,340p
 summary{display:grid;grid-template-columns:1fr auto;gap:8px}summary:after{grid-column:2;grid-row:1/4}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}svg g{transform-origin:center;animation:spin 100s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}}
+#trayectoria ~ p{line-height:1.6}
+#trayectoria ~ p:has(strong){padding-bottom:12px;border-bottom:1px solid var(--line)}
+@media(min-width:761px){summary small{width:102px}}
 </style>
 <header><a href="#" aria-label="Inicio">DR<span style="color:var(--pink)">T.</span></a>
 <nav><a href="#casos">Casos</a><a href="#perfil">Perfil</a><a href="#trayectoria">Trayectoria</a><a href="#contacto">Contacto</a></nav>
 <button aria-label="Cambiar tema" aria-pressed="false">☀</button></header>
 <main>
 <section class="hero">
-<small>QA / UX · OPERACIONES DE PRODUCTO</small>
+<small>DEFECT &amp; INCIDENT MANAGER</small>
 <h1>Daniela<br><i>Rodríguez Toríz</i></h1>
-<p>Investigo dónde se atoran las personas al usar un producto y trabajo con desarrollo para simplificar los pasos que les cuestan tiempo.</p>
+<p>Coordino la atención de incidentes y defectos para BanCoppel desde AppWhere. Trabajo con los equipos técnicos y de negocio para recuperar el servicio y validar cada corrección.</p>
 <div class="actions"><a href="#casos">Ver casos ↓</a><a href="#contacto">Conversemos</a></div>
 <svg aria-hidden="true" viewBox="-250 -250 500 500">
 <defs>
@@ -94,10 +97,12 @@ if(cases.length){
   const summary=document.createElement('summary');
   const name=document.createElement('b');
   name.textContent=h.textContent.split('—').pop().trim();
-  summary.innerHTML='<small>CONEKTA / 0'+(i+1)+'</small>';
+  const label=document.createElement('small');
+  label.textContent=['BanCoppel','Santander','Gazeti','Conekta','Conekta'][i] || 'Caso';
+  summary.append(label);
   summary.append(name);
   const result=document.createElement('span');
-  result.textContent=i===0?'7 días → 24 h':'≈100 → 1 ticket';
+  result.textContent=['QA · UAT · RCA','SLA · OLA','4 operadores','7 días → 24 h','≈100 → 1 ticket'][i] || '';
   summary.append(result);
   panel.append(summary);
   while(h.nextElementSibling && h.nextElementSibling.tagName!=='H2')panel.append(h.nextElementSibling);
